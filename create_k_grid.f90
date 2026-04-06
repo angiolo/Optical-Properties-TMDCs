@@ -1,5 +1,5 @@
 ! This program creates a grid over the full BZ
-! or its TR portion.
+! or its time-reversed portion (tIBZ).
 ! Angiolo Huaman, PhD
 
 program main
