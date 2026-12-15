@@ -1,4 +1,5 @@
 ! This program creates a grid over the full BZ
+! (the parallelogram defined by b_1 and b_2 in params.f90)
 ! or its time-reversed portion (tIBZ).
 ! Angiolo Huaman, PhD
 
