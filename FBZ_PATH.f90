@@ -3,7 +3,7 @@
 ! G-->M-->K (CHECK NOTES)
 ! Output format:
 ! kx , ky , length along the path
-program angiolo
+program main
 use params
 implicit none
 integer l,ni,n
